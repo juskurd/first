@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Завдання 1 - grid layout</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrapper {
+  display: grid;
+  height: 100vh;
+  grid-auto-rows: 1fr;
+  grid-template-areas: "header" "cyan" "red" "green" "yellow" "gray" "footer";
+}
+.block { margin: 1.5px; border: 1px solid lightgray; }
+.header { grid-area: header; background: #5b9bd5; }
+.cyan { grid-area: cyan; background: #5fd3d3; }
+.red { grid-area: red; background: #e06b6b; }
+.green { grid-area: green; background: #30a577; }
+.yellow { grid-area: yellow; background: #ffc000; }
+.gray { grid-area: gray; background: #707f84; }
+.footer { grid-area: footer; background: #c55a11; }
+
+@media (min-width: 500px) {
+  .wrapper {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "header header" "cyan red" "green green" "yellow yellow" "gray gray" "footer footer";
+  }
+}
+@media (min-width: 750px) {
+  .wrapper {
+    grid-template-columns: 3fr 3fr 4fr;
+    grid-template-areas: "header header header" "cyan red yellow" "green green yellow" "gray gray gray" "footer footer footer";
+  }
+}
+@media (min-width: 950px) {
+  .wrapper {
+    grid-template-columns: 6fr 6fr 8fr 5fr;
+    grid-template-rows: 8fr 5fr 7fr 3fr;
+    grid-template-areas: "header header header gray" "cyan red yellow gray" "green green yellow gray" "footer footer footer footer";
+  }
+}
+@media (min-width: 1200px) {
+  .wrapper { grid-template-columns: 6fr 6fr 8fr 3fr; }
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="block header"></div>
+  <div class="block cyan"></div>
+  <div class="block red"></div>
+  <div class="block green"></div>
+  <div class="block yellow"></div>
+  <div class="block gray"></div>
+  <div class="block footer"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Завдання 1 - float</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrapper { height: 100vh; }
+.left { float: left; width: 100%; height: calc(100% * 5 / 7); }
+.block { float: left; width: calc(100% - 3px); }
+.header, .cyan, .red, .yellow, .green { height: calc(20% - 3px); }
+.gray, .footer { height: calc(100% / 7 - 3px); }
+.block { margin: 1.5px; border: 1px solid lightgray; }
+.header { background: #5b9bd5; }
+.cyan { background: #5fd3d3; }
+.red { background: #e06b6b; }
+.green { background: #30a577; }
+.yellow { background: #ffc000; }
+.gray { background: #707f84; }
+.footer { background: #c55a11; }
+
+@media (min-width: 500px) {
+  .left { height: calc(100% * 4 / 6); }
+  .header, .cyan, .red, .yellow, .green { height: calc(25% - 3px); }
+  .gray, .footer { height: calc(100% / 6 - 3px); }
+  .cyan, .red { width: calc(50% - 3px); }
+}
+@media (min-width: 750px) {
+  .left { height: 60%; }
+  .header, .cyan, .red, .green { height: calc(100% / 3 - 3px); }
+  .yellow { float: right; width: calc(40% - 3px); height: calc(200% / 3 - 3px); }
+  .gray, .footer { height: calc(20% - 3px); }
+  .cyan, .red { width: calc(30% - 3px); }
+  .green { width: calc(60% - 3px); }
+}
+@media (min-width: 950px) {
+  .left { width: 80%; height: calc(100% * 20 / 23); }
+  .header { height: calc(40% - 3px); }
+  .cyan, .red { height: calc(25% - 3px); }
+  .green { height: calc(35% - 3px); }
+  .yellow { height: calc(60% - 3px); }
+  .gray { width: calc(20% - 3px); height: calc(100% * 20 / 23 - 3px); }
+  .footer { height: calc(100% * 3 / 23 - 3px); }
+}
+@media (min-width: 1200px) {
+  .left { width: 87%; }
+  .gray { width: calc(13% - 3px); }
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="left">
+    <div class="block header"></div>
+    <div class="block cyan"></div>
+    <div class="block red"></div>
+    <div class="block yellow"></div>
+    <div class="block green"></div>
+  </div>
+  <div class="block gray"></div>
+  <div class="block footer"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Завдання 1 - flexbox</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrapper { display: flex; flex-direction: column; height: 100vh; }
+.main, .left, .middle, .small, .row { display: contents; }
+.block { flex: 1; }
+.block { margin: 1.5px; border: 1px solid lightgray; }
+.header { background: #5b9bd5; }
+.cyan { background: #5fd3d3; }
+.red { background: #e06b6b; }
+.green { background: #30a577; }
+.yellow { background: #ffc000; }
+.gray { background: #707f84; }
+.footer { background: #c55a11; }
+
+@media (min-width: 500px) {
+  .row { display: flex; flex: 1; }
+}
+@media (min-width: 750px) {
+  .middle { display: flex; flex: 2; }
+  .small { display: flex; flex-direction: column; flex: 3; }
+  .yellow { flex: 2; }
+}
+@media (min-width: 950px) {
+  .main { display: flex; flex: 20; }
+  .left { display: flex; flex-direction: column; flex: 80; }
+  .gray { flex: 20; }
+  .header { flex: 8; }
+  .middle { flex: 12; }
+  .row { flex: 5; }
+  .green { flex: 7; }
+  .footer { flex: 3; }
+}
+@media (min-width: 1200px) {
+  .left { flex: 87; }
+  .gray { flex: 13; }
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="main">
+    <div class="left">
+      <div class="block header"></div>
+      <div class="middle">
+        <div class="small">
+          <div class="row">
+            <div class="block cyan"></div>
+            <div class="block red"></div>
+          </div>
+          <div class="block green"></div>
+        </div>
+        <div class="block yellow"></div>
+      </div>
+    </div>
+    <div class="block gray"></div>
+  </div>
+  <div class="block footer"></div>
+</div>
+</body>
+</html>
