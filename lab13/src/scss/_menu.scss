@@ -1,0 +1,63 @@
+@use 'variables' as *;
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  padding: 0 20px;
+  background: $bg;
+  border-bottom: 2px solid $page-bg;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: $text;
+  text-decoration: none;
+
+  span {
+    font-size: 14px;
+    color: #4aa3df;
+  }
+}
+
+.menu {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  a {
+    color: $text;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+
+    &:hover {
+      color: $accent;
+    }
+
+    &.active {
+      color: $accent;
+    }
+  }
+}
+
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  a {
+    color: $text;
+    text-decoration: none;
+  }
+}
+
+.auth {
+  font-size: 14px;
+  border-bottom: 1px dashed $text;
+}

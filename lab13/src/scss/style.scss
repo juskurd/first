@@ -1,0 +1,15 @@
+@use 'variables' as *;
+@use 'menu';
+@use 'cards';
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: $page-bg;
+  color: $text;
+}
+
+.page {
+  max-width: 1250px;
+  margin: 0 auto;
+}
